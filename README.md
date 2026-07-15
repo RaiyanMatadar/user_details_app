@@ -1,1 +1,1 @@
-# user_details_app
+# Dynamic User Details Page

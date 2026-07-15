@@ -1,0 +1,57 @@
+/* Simple basic styling - nothing fancy */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #333333;
+}
+
+/* the box that holds the list of users */
+.user-list {
+  background-color: white;
+  border: 1px solid #cccccc;
+  padding: 20px;
+  border-radius: 5px;
+  max-width: 400px;
+}
+
+.user-list ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.user-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+/* simple link styling */
+.user-link {
+  color: blue;
+  text-decoration: underline;
+  font-size: 18px;
+}
+
+.user-link:hover {
+  color: darkblue;
+}
+
+/* box for the user details page */
+.details-box {
+  background-color: white;
+  border: 1px solid #cccccc;
+  padding: 20px;
+  border-radius: 5px;
+  max-width: 400px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: green;
+}
